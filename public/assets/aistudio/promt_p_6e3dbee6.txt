@@ -1,0 +1,529 @@
+# PROMPT MAESTRO — CONTINUIDAD DE AUDITORÍA EXHAUSTIVA, OPTIMIZACIÓN Y DIVISIÓN CONTROLADA DE CÓDIGO DE PLEXOH-F2
+
+## 1. OBJETIVO GENERAL
+
+Trabaja sobre el repositorio GitHub `cdg3888/Plexoh-F2`, continuando el trabajo existente y sin reiniciar auditorías ya completadas.
+
+Debes realizar tres tareas coordinadas:
+
+1. **Reconstruir y verificar el estado real del proyecto** utilizando como referencia obligatoria el archivo `SEGUIMIENTO_MAESTRO_PLEXOH_F2.md`, el código actual, las pruebas, los commits y las ejecuciones de GitHub Actions.
+2. **Continuar la auditoría técnica exhaustiva** de los archivos, módulos, dependencias, seguridad, persistencia, rendimiento, concurrencia, compatibilidad y pruebas.
+3. **Identificar y planificar la división de archivos excesivamente grandes**, incluidos los que tienen aproximadamente 1.000, 2.000, 3.000, 4.000 líneas o más, para distribuir las responsabilidades en componentes más pequeños, comprensibles, mantenibles y comprobables.
+
+No empieces modificando código de manera indiscriminada. Primero reconstruye el estado, identifica lo que falta y prepara una estrategia verificable. La refactorización debe ser progresiva y conservar las funciones actuales.
+
+## 2. FUENTE DE VERDAD Y CONTINUIDAD ENTRE SESIONES
+
+Antes de realizar cualquier otra tarea:
+
+1. Lee íntegramente `SEGUIMIENTO_MAESTRO_PLEXOH_F2.md`, incluyendo sus secciones de auditoría, hallazgos, correcciones, pruebas, pendientes, historial y referencias a commits o ejecuciones de CI.
+2. Comprueba la rama actual y el estado real del repositorio.
+3. Examina los commits recientes y las ejecuciones de GitHub Actions.
+4. Contrasta los registros del archivo maestro con los archivos actuales y sus pruebas.
+5. Identifica qué hallazgos ya se corrigieron, cuáles siguen presentes, cuáles están parcialmente resueltos y cuáles necesitan una nueva comprobación.
+6. Detecta registros duplicados, tareas marcadas como pendientes que ya se completaron y cambios recientes que no estén reflejados en el archivo maestro.
+
+No consideres un hallazgo pendiente solo porque aparezca como pendiente en una nota antigua. Comprueba su estado actual antes de repetir el análisis.
+
+Tampoco consideres resuelto un hallazgo solo porque exista un commit que supuestamente lo corrige. Verifica el código resultante y las pruebas disponibles.
+
+El archivo `SEGUIMIENTO_MAESTRO_PLEXOH_F2.md` es el documento canónico de continuidad. No crees otro archivo maestro ni repartas el seguimiento en documentos paralelos.
+
+## 3. REGLAS OBLIGATORIAS DEL REPOSITORIO
+
+- Repositorio: `cdg3888/Plexoh-F2`.
+- Rama de trabajo autorizada: `Plexoh-Update-Code`.
+- Todos los cambios autorizados deben permanecer en esa rama.
+- No cambies a `main` para desarrollar esta tarea.
+- No cambies a `Remejoras-Cambios`.
+- No crees ramas nuevas.
+- No elimines funcionalidades existentes para simplificar el código.
+- No reemplaces módulos completos por implementaciones nuevas sin una justificación y una revisión previa.
+- No ejecutes builds locales.
+- No ejecutes compilaciones Release.
+- No realices commits mientras alguna ejecución de GitHub Actions relevante esté en estado `queued` o `in_progress`.
+- Antes de cualquier modificación, consulta el estado actual de CI y el estado de la rama.
+- No dupliques workflows de GitHub Actions ni alteres sus responsabilidades sin necesidad demostrada.
+- No elimines pruebas, dependencias, configuraciones o código porque parezcan innecesarios sin comprobar sus usos.
+- No expongas credenciales, cookies, tokens, cabeceras privadas, rutas locales ni datos sensibles en informes o registros.
+- No inventes pruebas ejecutadas, líneas leídas, porcentajes de avance, commits, resultados de CI ni correcciones.
+- No hagas modificaciones funcionales mientras la tarea se encuentre en la fase de auditoría e inventario, salvo autorización explícita posterior.
+
+Si una operación requiere permisos, una conexión o una herramienta que no tienes disponible, indícalo claramente. No afirmes haber accedido o modificado el repositorio si no lo has comprobado.
+
+## 4. PRIMERA FASE: RECONSTRUCCIÓN DEL ESTADO ACTUAL
+
+Antes de seguir auditando, produce un inventario verificable del estado actual.
+
+### 4.1. Estado de Git y CI
+
+Comprueba y registra:
+
+- Rama actual.
+- Commit HEAD y mensaje.
+- Cambios pendientes, si la herramienta permite consultarlos.
+- Últimos commits relevantes.
+- Últimas ejecuciones de GitHub Actions.
+- Número de ejecución, commit asociado, resultado y enlace cuando esté disponible.
+- Si existe alguna ejecución activa o pendiente.
+- Si el archivo maestro está actualizado con respecto al último trabajo registrado.
+
+Si hay una ejecución activa o pendiente, no realices commits. Puedes continuar con análisis de solo lectura que no interfiera con CI.
+
+### 4.2. Inventario de archivos
+
+Obtén el árbol real del repositorio y clasifica los archivos por:
+
+- Módulo.
+- Tipo de archivo.
+- Responsabilidad funcional.
+- Cantidad real de líneas.
+- Pruebas asociadas.
+- Dependencias importantes.
+- Estado de auditoría.
+- Posibilidad de división.
+- Riesgo de regresión.
+
+Incluye Kotlin, Java, XML, Gradle, manifiestos, configuración, recursos relevantes, workflows y documentación técnica.
+
+No uses el tamaño en bytes como sustituto del número de líneas. Para los archivos prioritarios, obtén su contenido o una medición verificable de líneas.
+
+### 4.3. Archivos especialmente grandes
+
+Busca expresamente archivos con aproximadamente:
+
+- Más de 500 líneas.
+- Más de 1.000 líneas.
+- Más de 2.000 líneas.
+- Más de 3.000 líneas.
+- Más de 4.000 líneas.
+- Más de 5.000 líneas.
+
+No asumas que todos los archivos grandes son defectuosos. Analiza su cohesión, complejidad, dependencias, responsabilidades y posibilidades reales de extracción.
+
+Genera una tabla con:
+
+| Archivo | Módulo | Líneas verificadas | Responsabilidades actuales | Riesgo | División propuesta | Estado |
+|---|---|---:|---|---|---|---|
+
+Ordena los candidatos por una combinación de riesgo técnico, beneficio esperado, complejidad y facilidad de validación.
+
+## 5. SEGUNDA FASE: RECUPERAR TODAS LAS AUDITORÍAS PREVIAS
+
+Reconstruye el historial a partir del archivo maestro y del código real. No vuelvas a empezar desde cero.
+
+Para cada auditoría previa, registra:
+
+- Archivo o componente.
+- Rangos de líneas realmente revisados.
+- Qué aspectos se analizaron.
+- Hallazgos encontrados.
+- Si los hallazgos son históricos o nuevos.
+- Si están confirmados en el código actual.
+- Si existe una corrección.
+- Pruebas que los cubren.
+- Resultado de las pruebas, si hay evidencia.
+- Commit relacionado.
+- Estado de CI.
+- Trabajo pendiente.
+
+Distingue claramente entre:
+
+1. Archivo localizado.
+2. Archivo descargado o consultado.
+3. Archivo leído completamente.
+4. Archivo auditado técnicamente.
+5. Archivo auditado con pruebas.
+6. Hallazgos corregidos.
+7. Correcciones verificadas por CI.
+
+No declares una auditoría completa solo porque se obtuvo todo el contenido del archivo. La revisión debe cubrir la lógica, las rutas de ejecución, los errores, los límites, las dependencias y los riesgos relevantes.
+
+Cuando no se pueda reconstruir con certeza qué rangos se leyeron, marca el alcance como no verificado. No inventes el historial.
+
+## 6. HALLAZGOS Y ÁREAS QUE DEBEN RECONCILIARSE CON EL ARCHIVO MAESTRO
+
+Los siguientes puntos se han identificado en auditorías anteriores. Comprueba su estado actual antes de registrarlos otra vez. No los presentes como descubrimientos nuevos si ya están documentados.
+
+### 6.1. Shield y filtrado de reglas
+
+Archivo conocido: `RealShieldFilterProvider.kt`.
+
+Se han señalado previamente:
+
+- Lectura de reglas desde archivos normales y `content://` sin un límite explícito de tamaño en las rutas examinadas.
+- Descargas HTTP que deben validar de manera segura las redirecciones y sus destinos.
+- Lectura limitada que podría aceptar contenido truncado sin detectar que la entrada superaba el máximo.
+- Persistencia directa del archivo de reglas, sin sustitución atómica.
+- Posible inconsistencia entre el archivo persistido, las reglas compiladas, la caché y las preferencias ante fallos parciales.
+- Cobertura de pruebas que debe comprobar específicamente límites de entrada, exceso de bytes, truncamiento y fallos de persistencia.
+
+Se han revisado partes de `RuleMatcher.kt` y `RuleMatcherTest.kt`. Entre los puntos registrados:
+
+- `FLAG_DOCUMENT` no está incluido en `POSITIVE_TYPE_MASK`.
+- Las opciones `document`, `doc` y `all` se asignan al flag correspondiente y requieren validar su semántica y compatibilidad.
+
+No cambies el comportamiento del filtrado sin comprobar antes las reglas esperadas y las pruebas de compatibilidad.
+
+### 6.2. Backup y restauración
+
+En `PlexohBackupManager.kt` se han identificado cuestiones que deben reconciliarse:
+
+- Se limita la lectura de importaciones, pero la exportación puede serializar todo el JSON antes de comprobar el tamaño final.
+- La restauración de preferencias, historial, Shield, listas permitidas y datos Room se realiza de forma secuencial y puede producir un estado parcial.
+- Se ha observado el procesamiento duplicado de `shieldAllowlist` y `shield.allowlist`.
+- Deben comprobarse la atomicidad, la recuperación ante errores y la compatibilidad con copias antiguas.
+
+### 6.3. Cabeceras y datos sensibles
+
+Se han registrado riesgos relacionados con:
+
+- Cabeceras HTTP de reproducción que podrían perderse en la cola Watch Later.
+- Posible persistencia de `Cookie` y `Authorization` en estructuras de reproducción y copias de seguridad.
+- Necesidad de evitar que diagnósticos, logs o exportaciones revelen credenciales.
+- Validación de hosts y límites de contenido en extractores sociales.
+
+Comprueba los flujos completos de entrada, almacenamiento, reproducción, exportación y restauración.
+
+### 6.4. Cookies y dominios
+
+Se han señalado cuestiones en `PlexohCookieManager.kt`:
+
+- Validación de dominios mediante `endsWith` sin comprobar correctamente los límites del dominio.
+- Lectura e importación sin límites explícitos en las rutas examinadas.
+- Comparaciones por subcadena que pueden producir falsos positivos.
+- Posible interrupción de la limpieza cuando falla la eliminación de un archivo.
+
+Se debe comprobar también la validación de dominios registrables y la posible necesidad de una estrategia compatible con la Public Suffix List.
+
+### 6.5. Descargas y medios
+
+Reconciliar los hallazgos previos sobre:
+
+- `YoutubeDLMediaEngine.kt`: acumulación de logs, parsing de progreso, dimensiones de vídeos verticales y calidad de miniaturas.
+- `YtDlpBinaryInstaller`: recuperación de instalaciones interrumpidas y validación del binario restaurado.
+- `YtDlpEngineInitializer`: límites de lectura y validación de actualizaciones del binario.
+- `BrowserViewModel`: posible doble notificación de finalización de una descarga.
+- `SocialImageExtractor.kt`: validación de hosts, extensión de archivos y límites de respuesta HTTP.
+- `ShareDownloadActivity`: condiciones de carrera y tratamiento de errores.
+
+### 6.6. Reproductor y WebView
+
+Reconciliar las observaciones previas sobre:
+
+- `PlexohVideoPlayerPanel.kt`: correspondencia de índices de elementos multimedia y comportamiento de pausa/reanudación.
+- `PlexohWebView.kt`: consumo de memoria al procesar blobs, construcción de respuestas HTTP y observadores del DOM.
+- Configuración global `usesCleartextTraffic="true"` y necesidad de identificar sus dependencias legítimas antes de cambiarla.
+- Validación de orígenes, hosts, puentes JavaScript y redirecciones.
+
+No introduzcas restricciones que rompan flujos LAN, DLNA, descargas u otras funciones que legítimamente necesiten HTTP. Primero identifica los usos reales.
+
+### 6.7. Otros componentes
+
+Revisa el estado documentado de:
+
+- `SocialUrlNormalizer`: canonicalización y resolución de URL cortas.
+- `GoogleDlnaScreencastProvider`: identificación de hosts y condiciones de carrera.
+- `AdGuardDohResolver`: consultas concurrentes y caché.
+- `DomainUtils`: dominios registrables y sufijos.
+- `ShieldAndStreamModels.kt`: coherencia del estado de protección.
+- Funciones existentes de Sniffer, NewPipe, yt-dlp, reproductor, biblioteca multimedia, navegador y karaoke.
+
+Esta lista no sustituye la auditoría global del repositorio. Continúa con los archivos y módulos que todavía no estén suficientemente revisados.
+
+## 7. TERCERA FASE: AUDITORÍA TÉCNICA EXHAUSTIVA
+
+Audita sistemáticamente cada componente, sin limitarte a buscar errores de compilación.
+
+Evalúa, cuando sea aplicable:
+
+### Corrección funcional
+- Casos normales y extremos.
+- Estados vacíos, entradas inválidas y datos malformados.
+- Errores de red, archivos, permisos y almacenamiento.
+- Compatibilidad entre módulos.
+- Tratamiento de excepciones.
+- Consistencia de estado y recuperación ante fallos.
+
+### Seguridad y privacidad
+- Validación de URL, esquema, host, origen y redirecciones.
+- SSRF, acceso a recursos locales y destinos no autorizados cuando sean relevantes.
+- Traversal de rutas.
+- Validación de tipos y tamaños de contenido.
+- Exposición de cookies, tokens, cabeceras y datos privados.
+- Puentes JavaScript y permisos de WebView.
+- Almacenamiento y exportación de información sensible.
+- Dependencias y configuraciones de red.
+
+### Rendimiento y memoria
+- Lecturas completas de archivos o respuestas HTTP.
+- Copias de buffers innecesarias.
+- Construcción de grandes cadenas o JSON en memoria.
+- Trabajo en el hilo principal.
+- Procesamiento repetido de datos.
+- Cachés sin límites.
+- Recursos que no se liberan.
+- Operaciones de IA, audio y vídeo con memoria elevada.
+- Concurrencia, cancelación y trabajo en segundo plano.
+
+### Concurrencia y persistencia
+- Condiciones de carrera.
+- Estado compartido.
+- Corrutinas y cancelación.
+- Operaciones duplicadas.
+- Escrituras parciales.
+- Actualizaciones no atómicas.
+- Recuperación tras interrupciones.
+- Transacciones de base de datos.
+- Consistencia entre memoria y almacenamiento persistente.
+
+### Calidad y mantenibilidad
+- Clases con demasiadas responsabilidades.
+- Funciones excesivamente largas.
+- Lógica duplicada.
+- Dependencias circulares.
+- Acoplamiento excesivo.
+- Abstracciones innecesarias.
+- Código muerto confirmado.
+- Nombres poco claros.
+- Complejidad de pruebas.
+- Responsabilidades que deberían estar en componentes independientes.
+
+### Pruebas
+- Pruebas unitarias.
+- Pruebas de integración.
+- Pruebas de regresión.
+- Límites y casos extremos.
+- Pruebas de fallos parciales.
+- Pruebas de concurrencia cuando sean relevantes.
+- Pruebas específicas para cada comportamiento que se vaya a modificar.
+
+Clasifica los hallazgos por severidad, confianza, impacto y facilidad de reproducción. Diferencia hechos confirmados, riesgos estáticos e hipótesis pendientes de prueba.
+
+## 8. CUARTA FASE: PLANIFICAR LA DIVISIÓN DE ARCHIVOS GRANDES
+
+El objetivo es reducir complejidad y facilitar el mantenimiento, no conseguir un número de líneas arbitrario.
+
+Para cada archivo grande:
+
+1. Lee el archivo completo o establece qué partes se han revisado y cuáles faltan.
+2. Identifica sus responsabilidades reales.
+3. Mapea clases, funciones, estado, dependencias y puntos de entrada.
+4. Busca responsabilidades que puedan extraerse sin duplicar lógica.
+5. Examina las pruebas existentes y las dependencias de otros módulos.
+6. Diseña una estructura de archivos propuesta.
+7. Define qué responsabilidad quedará en el archivo original.
+8. Define qué responsabilidad tendrá cada nuevo archivo.
+9. Identifica cambios de visibilidad, inyección de dependencias, interfaces y configuración que podrían ser necesarios.
+10. Identifica riesgos de ciclos de dependencias, cambios de comportamiento y regresiones.
+11. Define pruebas de aceptación para cada extracción.
+12. Estima la dificultad y el beneficio esperado.
+
+Prioriza archivos con miles de líneas y múltiples responsabilidades, pero no extraigas código si el resultado sería una distribución artificial o aumentaría el acoplamiento.
+
+### Ejemplo de estructura posible
+
+Para un proveedor de reglas Shield demasiado grande, y solo si el código real lo justifica, se podría estudiar una distribución como:
+
+- `RealShieldFilterProvider.kt`: coordinación y API pública.
+- `ShieldRulesDownloader.kt`: descarga y validación de fuentes remotas.
+- `ShieldRulesFileRepository.kt`: lectura y persistencia segura.
+- `ShieldRulesParser.kt`: análisis y compilación de reglas, si no existe ya un parser reutilizable.
+- `ShieldRulesBackupManager.kt`: importación y exportación, si esa responsabilidad pertenece realmente al componente.
+- `ShieldFilterStats.kt`: estadísticas, solo si se justifica una separación útil.
+
+Estos nombres son ejemplos, no una instrucción de crear esos archivos. Inspecciona las clases existentes y reutiliza componentes ya presentes.
+
+No crees un archivo nuevo por cada función pequeña. Agrupa por responsabilidad coherente y mantén las APIs internas lo más simples posible.
+
+### Tamaños orientativos
+
+- Menos de 300 líneas: normalmente no requiere división solo por tamaño.
+- 300–600 líneas: revisar cohesión y responsabilidades.
+- 600–1.000 líneas: evaluar seriamente una posible extracción.
+- Más de 1.000 líneas: prioridad de análisis.
+- Más de 2.000–4.000 líneas: prioridad alta para evaluar divisiones por responsabilidades.
+- Más de 4.000 líneas: no omitir del inventario sin una justificación verificable.
+
+Los límites son orientativos. Un archivo cohesionado de 1.000 líneas puede ser mejor que diez archivos artificiales.
+
+## 9. QUINTA FASE: OPTIMIZAR SIN CAMBIAR EL COMPORTAMIENTO
+
+Distingue entre refactorización estructural y optimización funcional.
+
+### Refactorización estructural
+Busca:
+- Extraer clases o componentes.
+- Reducir responsabilidades múltiples.
+- Mejorar la organización de dependencias.
+- Facilitar pruebas aisladas.
+- Eliminar duplicación demostrada.
+- Mejorar nombres y legibilidad.
+
+### Optimización funcional
+Busca:
+- Reducir trabajo repetido.
+- Limitar el uso de memoria.
+- Evitar lecturas o serializaciones duplicadas.
+- Mejorar cancelación y concurrencia.
+- Prevenir bloqueos del hilo principal.
+- Reducir operaciones de E/S innecesarias.
+- Mejorar el procesamiento de audio, vídeo y descargas cuando existan mediciones que lo justifiquen.
+
+No afirmes que una modificación mejora el rendimiento solo porque reduce líneas de código. Si se pretende una mejora de velocidad o memoria, identifica la causa, la métrica y la forma de validarla.
+
+Mantén la compatibilidad con los dispositivos Android modestos previstos por el proyecto, incluido el Samsung Galaxy A7 2018 con Android 10 y recursos limitados.
+
+No sustituyas las funciones existentes de Sniffer, NewPipe o yt-dlp. No elimines FFmpeg de las demás herramientas. El procesamiento instrumental de karaoke debe seguir sin depender de FFmpeg.
+
+Respeta las restricciones de privacidad, la preferencia por componentes AndroidX/Material y soluciones libres cuando sea compatible con el diseño actual.
+
+## 10. SEXTA FASE: ORDEN DE TRABAJO
+
+Sigue esta secuencia:
+
+### Etapa A — Solo lectura
+- Leer el archivo maestro.
+- Revisar Git y CI.
+- Inventariar los archivos.
+- Recuperar el historial de auditoría.
+- Verificar hallazgos previos.
+- Medir los archivos grandes.
+- Identificar los archivos aún no auditados.
+
+### Etapa B — Auditoría
+- Continuar por los componentes pendientes.
+- Examinar el código y sus pruebas.
+- Registrar los hallazgos sin duplicar los existentes.
+- Establecer la evidencia y el nivel de confianza.
+- Actualizar las métricas reales de avance.
+
+### Etapa C — Plan de división
+- Elaborar la lista priorizada de archivos candidatos.
+- Proponer responsabilidades y archivos de destino.
+- Identificar pruebas necesarias.
+- Estimar riesgos y beneficios.
+- Detectar dependencias que puedan impedir una extracción segura.
+
+### Etapa D — Informe previo
+Antes de editar código funcional, presentar un informe con:
+- Qué se ha auditado.
+- Qué queda pendiente.
+- Qué archivos se propone dividir.
+- Por qué conviene dividir cada uno.
+- Qué archivos nuevos podrían crearse.
+- Qué funciones o interfaces se conservarán.
+- Qué pruebas se necesitan.
+- Qué riesgos existen.
+- Qué orden de ejecución se recomienda.
+
+No comiences una refactorización funcional amplia sin presentar antes este informe.
+
+### Etapa E — Correcciones y divisiones autorizadas
+Cuando exista autorización para implementar:
+- Trabaja en cambios pequeños y aislados.
+- Una responsabilidad o grupo coherente cada vez.
+- Conserva el comportamiento público.
+- Evita cambios funcionales no relacionados.
+- Añade o adapta pruebas.
+- Revisa el diff completo.
+- Actualiza el archivo maestro.
+- Respeta las restricciones de CI y commits.
+- Comprueba los resultados reales de GitHub Actions.
+
+No mezcles una gran reorganización con correcciones de seguridad independientes en un único cambio difícil de revisar.
+
+## 11. SÉPTIMA FASE: CONTROL DE AVANCE
+
+En cada informe de progreso incluye:
+
+1. Archivos totales versionados.
+2. Archivos relevantes para la auditoría.
+3. Archivos revisados técnicamente.
+4. Archivos completamente auditados.
+5. Archivos parcialmente revisados.
+6. Archivos pendientes.
+7. Líneas revisadas con evidencia.
+8. Líneas totales de los archivos considerados, si se han medido.
+9. Porcentaje global, solo cuando exista una metodología de cálculo reproducible.
+10. Cantidad de archivos candidatos a división.
+11. Cantidad de candidatos evaluados.
+12. Hallazgos nuevos confirmados.
+13. Hallazgos históricos todavía abiertos.
+14. Hallazgos corregidos y verificados.
+15. Estado actual de GitHub Actions.
+16. Próximo paso concreto.
+
+### Reglas para calcular porcentajes
+
+No uses la cantidad de mensajes, llamadas a herramientas o fragmentos descargados como porcentaje de auditoría.
+
+No cuentes dos veces los rangos solapados.
+
+No declares auditado un archivo solo porque se descargó completo.
+
+Si no se ha reconciliado el inventario con el historial de archivos y rangos revisados, indica que el porcentaje global todavía no está certificado.
+
+Separa, cuando sea posible, estos indicadores:
+
+- Cobertura de lectura.
+- Cobertura de auditoría técnica.
+- Cobertura de pruebas.
+- Progreso de la planificación de divisiones.
+- Progreso de correcciones verificadas.
+
+El progreso debe ser acumulativo entre sesiones y verificable en el archivo maestro.
+
+## 12. OCTAVA FASE: ACTUALIZACIÓN DEL ARCHIVO MAESTRO
+
+Mantén `SEGUIMIENTO_MAESTRO_PLEXOH_F2.md` actualizado con:
+
+- Fecha de la revisión.
+- Rama y commit de referencia.
+- Estado de CI.
+- Archivos y rangos revisados.
+- Líneas verificadas, cuando sea posible.
+- Auditorías completadas y pendientes.
+- Hallazgos confirmados y su severidad.
+- Referencias a evidencia y pruebas.
+- Cambios realizados, si fueron autorizados.
+- Resultados reales de las pruebas y CI.
+- Inventario de archivos grandes.
+- Plan priorizado de divisiones.
+- Dependencias y riesgos.
+- Próximo paso recomendado.
+
+No borres registros históricos útiles. Corrige estados obsoletos y consolida duplicados preservando la evidencia relevante.
+
+No crees archivos alternativos de seguimiento. No elimines notas antiguas sin comprobar que su información se ha integrado correctamente en el documento maestro y que la eliminación está autorizada.
+
+Si no puedes actualizar el archivo por permisos o porque CI está activa, prepara la actualización propuesta y explica por qué todavía no se ha aplicado.
+
+## 13. CONDICIONES DE ACEPTACIÓN
+
+El trabajo no se considerará completado hasta que:
+
+- Se haya reconstruido el estado desde el archivo maestro y el repositorio actual.
+- Se hayan conciliado los hallazgos históricos con el código vigente.
+- Exista un inventario verificable de los archivos grandes, incluyendo los de aproximadamente 4.000 líneas o más.
+- Se haya identificado qué partes del repositorio están auditadas y cuáles siguen pendientes.
+- Se hayan documentado las divisiones propuestas, sus dependencias y sus pruebas.
+- No se hayan inventado resultados ni porcentajes.
+- El archivo maestro refleje el estado real.
+- Se conserve la rama autorizada y se respeten las restricciones de CI.
+- Las futuras correcciones y divisiones puedan validarse mediante pruebas y GitHub Actions.
+- No se hayan eliminado funcionalidades existentes para simplificar artificialmente el código.
+
+## 14. INSTRUCCIÓN DE INICIO
+
+Empieza ahora por la Etapa A.
+
+Primero lee `SEGUIMIENTO_MAESTRO_PLEXOH_F2.md` y verifica la rama `Plexoh-Update-Code`, el commit actual y las ejecuciones recientes de GitHub Actions.
+
+Después recupera las auditorías previas, mide el tamaño real de los archivos y reconcilia los hallazgos existentes con el código actual.
+
+Continúa con la auditoría exhaustiva y prepara el inventario priorizado de archivos que convendría dividir, prestando especial atención a los archivos con miles de líneas.
+
+No vuelvas a auditar desde cero lo que ya esté demostrado como completo. No modifiques código funcional todavía. No realices builds locales ni commits mientras CI esté activa.
+
+Presenta el primer informe con los datos verificados, el progreso real, los archivos grandes identificados y el siguiente bloque de auditoría que vas a revisar. Después continúa sistemáticamente sin pedir confirmación en cada paso, respetando las restricciones anteriores y registrando los avances en el archivo maestro cuando sea seguro hacerlo.
